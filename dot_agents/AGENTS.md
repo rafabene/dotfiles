@@ -28,6 +28,12 @@
 - Cada ticket ganha uma branch `HYPERFLEET-XXX-descricao` criada a partir de `origin/main` no clone existente, sem worktree. Antes de trocar de branch, confira se não há mudanças não commitadas nem commits não enviados; se houver, pergunte.
 - Faça push para o `fork` e abra a PR contra o `origin`.
 
+## GitLab
+
+- Repos no GitLab (`gitlab.cee.redhat.com`, ex.: `app-interface`, `konflux-release-data`) ficam em `~/projetos/<repo>` e são acessados com o `glab`; GitHub continua com `gh`.
+- Lá o termo é MR (merge request); branch continua `HYPERFLEET-XXX-descricao`.
+- A API do GitLab só responde com VPN. Se `glab auth status` falhar por DNS, avise e registre a partir do git local — não conclua que não há MR.
+
 ## Jira
 
 - Ao criar ou editar um ticket, não coloque a chave (ex.: `HYPERFLEET-123`) nem a de outro ticket no summary; o Jira já mostra a chave.
@@ -56,7 +62,7 @@ Vault: `~/Documents/Obsidian Vault`, a segunda memória compartilhada entre os a
 
 ### Gravar
 
-- Trabalho que ficou pela metade: `Handoffs/`. Tarefa relevante concluída: uma linha em `Daily/`.
+- Trabalho que ficou pela metade: `Handoffs/`. Tarefa relevante concluída: uma linha em `Daily/`, inclusive quando o repo é do GitLab (com o link do MR).
 - Decisão ou padrão novo: rascunho em `Inbox/`, com o template de `Templates/` e `status: draft`. Eu promovo.
 - Preferência minha ou correção que eu fiz: `Agents/`.
 - Escreva só em `Daily/`, `Handoffs/`, `Agents/` e `Inbox/`. Grave apenas o que for novo: o que o Jira, o git ou um ADR já guardam não entra.
