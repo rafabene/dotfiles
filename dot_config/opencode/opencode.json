@@ -61,14 +61,5 @@
       ]
     }
   },
-  "skills": [
-    "~/.claude/plugins/marketplaces/hyperfleet-claude-plugins/hyperfleet-devtools/skills",
-    "~/.claude/plugins/marketplaces/hyperfleet-claude-plugins/hyperfleet-architecture/skills",
-    "~/.claude/plugins/marketplaces/hyperfleet-claude-plugins/hyperfleet-code-review/skills",
-    "~/.claude/plugins/marketplaces/hyperfleet-claude-plugins/hyperfleet-jira/skills",
-    "~/.claude/plugins/marketplaces/hyperfleet-claude-plugins/hyperfleet-work-triage/skills",
-    "~/.claude/plugins/marketplaces/hyperfleet-claude-plugins/hyperfleet-standards/skills",
-    "~/.claude/plugins/marketplaces/hyperfleet-claude-plugins/hyperfleet-release/skills",
-    "~/.claude/plugins/marketplaces/hyperfleet-claude-plugins/hyperfleet-operational-readiness/skills"
-  ]
+  "skills": []
 }

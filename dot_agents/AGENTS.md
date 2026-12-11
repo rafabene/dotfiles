@@ -24,7 +24,7 @@
 
 ## Repositórios
 
-- Repositórios do HyperFleet ficam em `~/projetos/hyperfleet/<repo>`, com `origin` = `openshift-hyperfleet/<repo>` e `fork` = seu fork (`rafabene/<repo>`; no `architecture`, `rafabene/hyperfleet-architecture`). Antes de clonar, verifique se o clone já existe; só clone se não existir.
+- Repositórios do HyperFleet ficam em `~/projetos/fleet-integrations/<repo>`, com `origin` = `openshift-hyperfleet/<repo>` e `fork` = seu fork (`rafabene/<repo>`; no `architecture`, `rafabene/hyperfleet-architecture`). Antes de clonar, verifique se o clone já existe; só clone se não existir.
 - Cada ticket ganha uma branch `HYPERFLEET-XXX-descricao` criada a partir de `origin/main` no clone existente, sem worktree. Antes de trocar de branch, confira se não há mudanças não commitadas nem commits não enviados; se houver, pergunte.
 - Faça push para o `fork` e abra a PR contra o `origin`.
 
@@ -63,6 +63,8 @@ Vault: `~/Documents/Obsidian Vault`, a segunda memória compartilhada entre os a
 ### Gravar
 
 - Trabalho que ficou pela metade: `Handoffs/`. Tarefa relevante concluída: uma linha em `Daily/`, inclusive quando o repo é do GitLab (com o link do MR).
+- Bullet de `Daily/` leva prefixo de categoria quando não for trabalho feito: `Blocked:` (precisa de ajuda do time) ou `Next:` (próxima semana). Sem prefixo, é trabalho feito — é assim que a skill `weekly-status` separa as categorias do relatório semanal. PTO não recebe prefixo: é anotado à mão no relatório.
+- `Handoffs/` sempre com uma seção `## Next` e o próximo passo em bullets: é de lá que o `weekly-status` tira "próxima semana".
 - Decisão ou padrão novo: rascunho em `Inbox/`, com o template de `Templates/` e `status: draft`. Eu promovo.
 - Preferência minha ou correção que eu fiz: `Agents/`.
 - Escreva só em `Daily/`, `Handoffs/`, `Agents/` e `Inbox/`. Grave apenas o que for novo: o que o Jira, o git ou um ADR já guardam não entra.
